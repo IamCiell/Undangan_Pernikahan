@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #3e2c1c, #a67c52);
+            color: #fff;
+            text-align: center;
+        }
+
+        .container {
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+
+        .nama {
+            font-size: 28px;
+            font-weight: 600;
+            margin-top: 20px;
+        }
+
+        .orangtua {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        .ayat {
+            margin: 30px 0;
+            font-style: italic;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 400px;
+            backdrop-filter: blur(10px);
+        }
+
+        .section-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .fade {
+            animation: fadeIn 2s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container fade">
+
+        <h1>Undangan Pernikahan</h1>
+
+        <div class="card">
+            <div class="nama">Suryo Prabowo</div>
+            <div class="orangtua">Putra dari Bapak Ismantoro & Ibu Ngatemi</div>
+
+            <div class="nama">✨ Zulaikha Itsnan Asysyifa, S.Pd</div>
+            <div class="orangtua">Putri dari Bapak Sarwito & Ibu Nofi</div>
+        </div>
+
+        <div class="ayat">
+            "Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu agar kamu merasa
+            tenteram kepadanya."<br>
+            (QS. Ar-Rum: 21)
+        </div>
+
+        <div class="card">
+            <div class="section-title">Rangkaian Acara</div>
+            🕊️ Akad Nikah <br><br>
+            🌸 Resepsi <br>
+            Pukul 08.00 WIB – Selesai <br><br>
+            📖 Tausiyah Pernikahan <br>
+            Oleh Bpk. Fauzan
+        </div>
+
+        <div class="card">
+            <div class="card">
+                <b>Lokasi</b><br><br>
+
+                <!-- MAP -->
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d247.3034885445641!2d110.923483872214!3d-7.370053129882434!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sid!2sid!4v1777696713199!5m2!1sid!2sid"
+                    style="width:200px; margin-top:15px; border-radius:10px;"></iframe>
+
+                <br>
+
+                <!-- QR CODE (GANTI DENGAN GAMBAR KAMU) -->
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://maps.app.goo.gl/QMfUtNnXaMcMSie19"
+                    alt="QR Code" style="width:150px; margin-top:15px; border-radius:10px;">
+
+                <p>Scan QR untuk buka lokasi</p>
+
+                <!-- TOMBOL -->
+                <a class="btn" href="https://maps.app.goo.gl/QMfUtNnXaMcMSie19" target="_blank">
+                    Buka di Google Maps
+                </a>
+
+                <p>
+                    Rumah Mempelai Pria <br>
+                    Genengsari RT 07 / RW 03 <br>
+                    Kalikobok, Kec. Tanon <br>
+                    Kab. Sragen
+                </p>
+            </div>
+        </div>
+
+        <div class="footer">
+            Merupakan kehormatan bagi kami atas kehadiran dan doa restu Anda
+        </div>
+
+    </div>
+
+</body>
+
+</html>
